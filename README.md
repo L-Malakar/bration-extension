@@ -1,4 +1,4 @@
-# <img src="https://github.com/L-Malakar/bration-extension/blob/main/image/icon-128.png" width="40" valign="middle"/> Bration-Extension
+# [<img src="https://github.com/L-Malakar/bration-extension/blob/main/image/icon-128.png" width="40" valign="middle"/> Bration-Extension](https://l-malakar.github.io/bration-extension/README)
 
 **Your Screen. Your Data. Everything Else — Blocked.**
 
@@ -9,8 +9,9 @@ An open-source ad, tracker, and popup blocker for browsers, powered by Brave's o
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL%202.0-black.svg)](https://opensource.org/licenses/MPL-2.0)
 [![Privacy policy: L. Malakar](https://img.shields.io/badge/Privacy%20policy-L.%20Malakar-green.svg)](https://l-malakar.github.io/bration-extension/)
 
+
 ---
-[![Banner](https://github.com/L-Malakar/bration-extension/blob/main/image/banner.png)](https://github.com/L-Malakar)
+[![Banner](https://github.com/L-Malakar/bration-extension/blob/main/image/banner.png)](https://l-malakar.github.io/bration-extension/README)
 ## ✨ Features
 
 - **Network-level blocking** — a stacked filter list (EasyList, EasyPrivacy, AdGuard Base, AdGuard Annoyances, plus dedicated scam/malvertising-redirect lists) checked against every request via a Rust engine compiled to WebAssembly
@@ -42,9 +43,11 @@ The Rust core lives in [`bration-extension-core/`](./bration-extension-core) and
 
 ## 🛠️ Building from source
 
-```bash
-# Requires Rust + wasm-pack
+`Requires Rust + wasm-pack`
+```
 cd bration-extension-core
+```
+```
 wasm-pack build --target web --release
 ```
 
