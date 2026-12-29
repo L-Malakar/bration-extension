@@ -72,4 +72,4 @@ Please open an [issue](https://github.com/L-Malakar/bration-extension/issues/new
 
 ---
 
-Developed independently by [**L. Malakar**](https://github.com/L-Malakar).
+Developed independently by [<img src="https://avatars.githubusercontent.com/u/261390550" width="25" valign="top"/>**L. Malakar**](https://github.com/L-Malakar).
